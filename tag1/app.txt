@@ -1,1 +1,2 @@
 This is the first version of my app.
+This is version 2 of my app.
